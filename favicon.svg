@@ -1,14 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
-<defs><linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f7df9e"/><stop offset=".5" stop-color="#d99138"/><stop offset="1" stop-color="#f4c875"/></linearGradient></defs>
-<rect width="128" height="128" rx="25" fill="#570718"/>
+<title>Kalyana Veedu</title>
+<defs><linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f6df9c"/><stop offset=".52" stop-color="#d99138"/><stop offset="1" stop-color="#f3c76e"/></linearGradient></defs>
+<rect width="128" height="128" rx="25" fill="#440113"/>
 <rect x="4" y="4" width="120" height="120" rx="22" fill="none" stroke="url(#gold)" stroke-width="2"/>
-<g fill="none" stroke="url(#gold)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
-<path d="M22 100V67c0-27 17-46 42-54 25 8 42 27 42 54v33"/>
-<path d="M34 100V68c0-20 12-34 30-40 18 6 30 20 30 40v32"/>
-<path d="M15 101h98"/>
-<path d="M64 39c-9 9-12 17-11 24 6-2 10-7 11-13 1 6 5 11 11 13 1-7-2-15-11-24z"/>
-<path d="M64 64C51 54 42 54 36 59c5 9 14 13 28 12 14 1 23-3 28-12-6-5-15-5-28 5z"/>
-<path d="M64 71v16m-11-7 11 8 11-8"/>
+<g fill="none" stroke="url(#gold)" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round">
+<path d="M12 91V68Q12 50 31 39L64 13 97 39Q116 50 116 68V91"/>
+<path d="M21 91V68Q21 54 36 46L64 24 92 46Q107 54 107 68V91"/>
+<path d="M9 93H119"/>
+<path d="M64 16V25"/>
+<path d="M59 27Q64 22 69 27V34H59Z"/>
+<path d="M56 34H72L69 45Q64 50 59 45Z"/>
+<path d="M61 50H67"/>
+<path d="M26 70H44M30 70V77H40V70M35 77V94M31 94H39"/>
+<path d="M35 56Q31 62 35 67Q39 62 35 56Z"/>
+<path d="M64 74C57 65 51 65 46 70 50 78 57 80 64 78 71 80 78 78 82 70 77 65 71 65 64 74Z"/>
+<path d="M64 74Q60 61 64 56Q68 61 64 74Z"/>
+<path d="M64 80V91M53 85L64 93 75 85"/>
 </g>
 </svg>
