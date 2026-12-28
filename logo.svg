@@ -1,23 +1,93 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 160" role="img" aria-labelledby="title desc">
-<title id="title">Kalyana Veedu</title><desc id="desc">Temple arch and lotus emblem with Kalyana Veedu wordmark and Tamil name.</desc>
-<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f6d58a"/><stop offset=".48" stop-color="#d88f36"/><stop offset="1" stop-color="#f1c875"/></linearGradient></defs>
-<g fill="none" stroke="url(#g)" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round">
-<path d="M20 133V91c0-36 24-66 61-76 37 10 61 40 61 76v42"/>
-<path d="M34 133V93c0-28 18-51 47-61 29 10 47 33 47 61v40"/>
-<path d="M49 133V94c0-20 12-36 32-44 20 8 32 24 32 44v39"/>
-<path d="M14 133h134M27 78h-9m130 0h-9M44 55l-9-8m101 8 9-8"/>
-<path d="M81 14V4m-8 9h16M81 4l-5-3m5 3 5-3"/>
-<path d="M81 68c-8 8-11 15-11 22 6-2 10-6 11-12 1 6 5 10 11 12 0-7-3-14-11-22z"/>
-<path d="M81 92c-13-10-22-11-29-7 5 9 14 13 29 12 15 1 24-3 29-12-7-4-16-3-29 7z"/>
-<path d="M81 97v13m-12-8 12 8 12-8"/>
-<path d="M61 133v-12m40 12v-12m-47 0h54"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" role="img" aria-labelledby="kv-title kv-desc">
+<title id="kv-title">Kalyana Veedu — Complete Wedding Planners</title>
+<desc id="kv-desc">Transparent gold logo with a temple-house roof, hanging bell, brass oil lamp, lotus, leaf sprig, Kalyana Veedu name and Complete Wedding Planners tagline. No parent company endorsement.</desc>
+<defs>
+  <linearGradient id="kv-gold" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#fff0b2"/>
+    <stop offset=".22" stop-color="#e9b64f"/>
+    <stop offset=".48" stop-color="#bd7928"/>
+    <stop offset=".7" stop-color="#f3cf78"/>
+    <stop offset="1" stop-color="#d28c32"/>
+  </linearGradient>
+  <linearGradient id="kv-text" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#ffe8a0"/>
+    <stop offset=".48" stop-color="#d99b37"/>
+    <stop offset="1" stop-color="#f7d77e"/>
+  </linearGradient>
+  <filter id="kv-shadow" x="-20%" y="-20%" width="140%" height="150%">
+    <feGaussianBlur in="SourceAlpha" stdDeviation="2.2" result="blur"/>
+    <feOffset dy="2" result="offset"/>
+    <feComponentTransfer><feFuncA type="linear" slope=".22"/></feComponentTransfer>
+    <feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+</defs>
+
+<!-- Temple-house roof and mandapam silhouette -->
+<g fill="none" stroke="url(#kv-gold)" stroke-linecap="round" stroke-linejoin="round" filter="url(#kv-shadow)">
+  <path d="M92 268 C180 222 302 136 450 34 C596 136 722 222 810 268" stroke-width="8"/>
+  <path d="M111 272 C216 226 325 151 450 65 C577 151 687 226 791 272" stroke-width="2.5"/>
+  <path d="M92 268 L92 435 M810 268 L810 435" stroke-width="7"/>
+  <path d="M108 273 L108 432 M794 273 L794 432" stroke-width="2.3"/>
+  <path d="M77 437 H824" stroke-width="6"/>
+  <path d="M92 448 H810" stroke-width="2"/>
+  <path d="M113 264 C151 244 190 210 247 176 C278 200 310 221 352 237" stroke-width="5"/>
+  <path d="M126 265 C163 242 201 217 247 190 C276 211 305 229 336 241" stroke-width="1.8"/>
+  <path d="M450 34 V49" stroke-width="5"/>
 </g>
-<g fill="#570718">
-<text x="190" y="76" font-family="Georgia, 'Times New Roman', serif" font-size="52" font-weight="500" letter-spacing="3.8">KALYANA VEEDU</text>
-<text x="193" y="111" font-family="'Noto Sans Tamil', 'Latha', sans-serif" font-size="26" letter-spacing="1.2">கல்யாண வீடு</text>
+
+<!-- Hanging temple bell -->
+<g fill="url(#kv-gold)" stroke="#9b5f1c" stroke-width="2.2" stroke-linejoin="round">
+  <circle cx="450" cy="57" r="7"/>
+  <path d="M444 65 Q450 59 456 65 L456 79 Q456 85 462 91 Q466 96 466 101 H434 Q434 96 438 91 Q444 85 444 79Z"/>
+  <path d="M434 101 Q450 107 466 101 L463 111 Q450 118 437 111Z"/>
+  <path d="M450 116 V124" fill="none" stroke-width="3"/>
+  <path d="M445 124 Q450 118 455 124 Q455 133 450 139 Q445 133 445 124Z"/>
 </g>
-<path d="M193 124H738" stroke="url(#g)" stroke-width="1.4"/>
-<path d="M455 118c-7 4-9 9-9 13 5-1 8-4 9-8 1 4 4 7 9 8 0-4-2-9-9-13z" fill="url(#g)"/>
-<text x="193" y="150" fill="#8b572b" font-family="Georgia, 'Times New Roman', serif" font-size="15" letter-spacing="5.1">YOUR COMPLETE WEDDING PARTNER</text>
+
+<!-- Decorative lamp on the left -->
+<g stroke="url(#kv-gold)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" filter="url(#kv-shadow)">
+  <path d="M184 284 Q191 270 198 284 L198 301 Q193 310 184 301Z" fill="url(#kv-gold)"/>
+  <path d="M166 308 H216 L207 320 H175Z" fill="url(#kv-gold)"/>
+  <path d="M177 320 H205 L200 335 H182Z" fill="url(#kv-gold)"/>
+  <path d="M190 335 V389" fill="none" stroke-width="8"/>
+  <path d="M180 350 H200 M181 371 H199" fill="none" stroke-width="3"/>
+  <path d="M173 388 H207 L213 401 H167Z" fill="url(#kv-gold)"/>
+  <path d="M161 402 H219 L224 416 H156Z" fill="url(#kv-gold)"/>
+  <path d="M151 417 H229 L235 429 H145Z" fill="url(#kv-gold)"/>
+  <path d="M177 309 Q190 292 203 309" fill="none" stroke-width="2"/>
+  <path d="M190 270 C179 257 185 247 190 241 C196 250 201 260 190 270Z" fill="url(#kv-gold)" stroke-width="1.8"/>
+</g>
+
+<!-- Graceful leaf sprig along the right roofline -->
+<g fill="url(#kv-gold)" stroke="#aa6a22" stroke-width="1.5" stroke-linejoin="round">
+  <path d="M727 224 Q757 183 792 159" fill="none" stroke="url(#kv-gold)" stroke-width="3"/>
+  <path d="M746 207 Q725 174 731 151 Q756 169 746 207Z"/>
+  <path d="M761 191 Q760 154 780 133 Q789 161 761 191Z"/>
+  <path d="M772 181 Q805 153 831 158 Q816 183 772 181Z"/>
+  <path d="M737 218 Q708 201 703 179 Q730 181 737 218Z"/>
+</g>
+
+<!-- Wordmark -->
+<g fill="url(#kv-text)" stroke="#8d541d" stroke-width="1.1" paint-order="stroke fill" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" filter="url(#kv-shadow)">
+  <text x="512" y="290" font-size="91" letter-spacing="3.4">KALYANA</text>
+  <text x="550" y="382" font-size="91" letter-spacing="4.5">VEEDU</text>
+</g>
+
+<!-- Lotus ornament beneath the wordmark -->
+<g fill="none" stroke="url(#kv-gold)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M510 426 C488 399 488 382 510 365 C532 382 532 399 510 426Z" fill="url(#kv-gold)" stroke-width="2"/>
+  <path d="M510 426 C479 399 460 399 448 411 C465 433 486 440 510 433 C534 440 555 433 572 411 C560 399 541 399 510 426Z"/>
+  <path d="M510 427 C489 415 472 416 458 430 M510 427 C531 415 548 416 562 430"/>
+  <path d="M510 430 V446" stroke-width="3"/>
+  <path d="M485 448 Q510 458 535 448" stroke-width="2.4"/>
+</g>
+
+<!-- Tagline rule and central knot -->
+<g fill="none" stroke="url(#kv-gold)" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M120 487 H390 M570 487 H780" stroke-width="2.2"/>
+  <path d="M438 487 C449 474 461 474 472 487 C483 500 495 500 506 487 C517 474 529 474 540 487" stroke-width="3.5"/>
+  <path d="M459 487 L478 468 L497 487 L478 506Z M483 487 L502 468 L521 487 L502 506Z" stroke-width="2.8"/>
+</g>
+<text x="450" y="535" text-anchor="middle" fill="url(#kv-text)" font-family="Georgia, 'Times New Roman', serif" font-size="27" letter-spacing="6.4">COMPLETE WEDDING PLANNERS</text>
 </svg>
