@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 160" role="img" aria-labelledby="title desc">
+<title id="title">Kalyana Veedu</title><desc id="desc">Temple arch and lotus emblem with Kalyana Veedu wordmark and Tamil name.</desc>
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f6d58a"/><stop offset=".48" stop-color="#d88f36"/><stop offset="1" stop-color="#f1c875"/></linearGradient></defs>
+<g fill="none" stroke="url(#g)" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round">
+<path d="M20 133V91c0-36 24-66 61-76 37 10 61 40 61 76v42"/>
+<path d="M34 133V93c0-28 18-51 47-61 29 10 47 33 47 61v40"/>
+<path d="M49 133V94c0-20 12-36 32-44 20 8 32 24 32 44v39"/>
+<path d="M14 133h134M27 78h-9m130 0h-9M44 55l-9-8m101 8 9-8"/>
+<path d="M81 14V4m-8 9h16M81 4l-5-3m5 3 5-3"/>
+<path d="M81 68c-8 8-11 15-11 22 6-2 10-6 11-12 1 6 5 10 11 12 0-7-3-14-11-22z"/>
+<path d="M81 92c-13-10-22-11-29-7 5 9 14 13 29 12 15 1 24-3 29-12-7-4-16-3-29 7z"/>
+<path d="M81 97v13m-12-8 12 8 12-8"/>
+<path d="M61 133v-12m40 12v-12m-47 0h54"/>
+</g>
+<g fill="#570718">
+<text x="190" y="76" font-family="Georgia, 'Times New Roman', serif" font-size="52" font-weight="500" letter-spacing="3.8">KALYANA VEEDU</text>
+<text x="193" y="111" font-family="'Noto Sans Tamil', 'Latha', sans-serif" font-size="26" letter-spacing="1.2">கல்யாண வீடு</text>
+</g>
+<path d="M193 124H738" stroke="url(#g)" stroke-width="1.4"/>
+<path d="M455 118c-7 4-9 9-9 13 5-1 8-4 9-8 1 4 4 7 9 8 0-4-2-9-9-13z" fill="url(#g)"/>
+<text x="193" y="150" fill="#8b572b" font-family="Georgia, 'Times New Roman', serif" font-size="15" letter-spacing="5.1">YOUR COMPLETE WEDDING PARTNER</text>
+</svg>
